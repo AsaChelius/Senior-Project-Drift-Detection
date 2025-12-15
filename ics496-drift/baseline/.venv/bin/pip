@@ -1,4 +1,4 @@
-#!/Users/asachelius/Documents/GitHub/Senior-Project-Drift-Detection/ics496-drift/baseline/.venv/bin/python3
+#!/Users/angeport/Documents/GitHub/Senior-Project-Drift-Detection/ics496-drift/baseline/.venv/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys

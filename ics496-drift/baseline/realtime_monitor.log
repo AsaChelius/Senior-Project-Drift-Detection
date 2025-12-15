@@ -3655,3 +3655,369 @@ Found 12 CloudTrail event(s) related to the drift:
   - 2025-11-19T00:23:55Z GetBucketLocation by Test from 141.239.161.203
   - 2025-11-19T00:23:55Z ListBuckets by Test from 141.239.161.203
   - 2025-11-19T00:22:03Z DescribeSecurityGroups by Test from 141.239.161.203
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-44-40Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+No matching CloudTrail events found in the recent window
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-44-40Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+No matching CloudTrail events found in the recent window
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-44-40Z.json
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+[2025-12-15T05-46-25Z] Starting realtime monitor (every 20s)
+[2025-12-15T05-46-25Z] Using existing snapshot as previous: baseline_2025-12-15T05-44-40Z.json
+[2025-12-15T05-46-25Z] Found canonical baseline: Baseline.json
+[2025-12-15T05-46-32Z] Captured snapshot: baseline_2025-12-15T05-46-32Z.json
+[2025-12-15T05-46-32Z] Drift detected between Baseline.json and baseline_2025-12-15T05-46-32Z.json:
+[2025-12-15T05-46-32Z] --- compare stdout begin ---
+[2025-12-15T05-46-32Z]   
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]   WARNING
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]     - Snapshots are from different AWS accounts!
+[2025-12-15T05-46-32Z]   
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]   IAM changes
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]     - User added: Test
+[2025-12-15T05-46-32Z]     - User removed: sandbox-user
+[2025-12-15T05-46-32Z]   
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]   S3 changes
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]     - Bucket added: uhsandbox-bucket-01
+[2025-12-15T05-46-32Z]     - Bucket removed: sandbox-bucket-asa32
+[2025-12-15T05-46-32Z]   
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]   EC2 Security Group changes
+[2025-12-15T05-46-32Z]   ================================================================================
+[2025-12-15T05-46-32Z]     - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+[2025-12-15T05-46-32Z]     - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+[2025-12-15T05-46-32Z]     - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+[2025-12-15T05-46-32Z]   
+[2025-12-15T05-46-32Z]   Done.
+[2025-12-15T05-46-32Z] --- compare stdout end ---
+[2025-12-15T05-46-32Z] Searching CloudTrail for keywords: 2025-09-17T22, 433Z, Bucket, Done, Group, Security, Snapshots, Test, User, VPC...
+[2025-12-15T05-46-33Z] No matching CloudTrail events found in the recent window
+[2025-12-15T05-46-33Z] Removed old legacy snapshot: baseline_2025-11-19T00-24-23Z.json
+[2025-12-15T05-46-33Z] Removed old legacy snapshot: baseline_2025-11-19T00-24-50Z.json
+[2025-12-15T05-46-33Z] Snapshot count (after trim): 2
+[2025-12-15T05-46-59Z] Captured snapshot: baseline_2025-12-15T05-46-59Z.json
+[2025-12-15T05-46-59Z] Drift detected between Baseline.json and baseline_2025-12-15T05-46-59Z.json:
+[2025-12-15T05-46-59Z] --- compare stdout begin ---
+[2025-12-15T05-46-59Z]   
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]   WARNING
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]     - Snapshots are from different AWS accounts!
+[2025-12-15T05-46-59Z]   
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]   IAM changes
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]     - User added: Test
+[2025-12-15T05-46-59Z]     - User removed: sandbox-user
+[2025-12-15T05-46-59Z]   
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]   S3 changes
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]     - Bucket added: uhsandbox-bucket-01
+[2025-12-15T05-46-59Z]     - Bucket removed: sandbox-bucket-asa32
+[2025-12-15T05-46-59Z]   
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]   EC2 Security Group changes
+[2025-12-15T05-46-59Z]   ================================================================================
+[2025-12-15T05-46-59Z]     - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+[2025-12-15T05-46-59Z]     - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+[2025-12-15T05-46-59Z]     - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+[2025-12-15T05-46-59Z]   
+[2025-12-15T05-46-59Z]   Done.
+[2025-12-15T05-46-59Z] --- compare stdout end ---
+[2025-12-15T05-46-59Z] Searching CloudTrail for keywords: 2025-09-17T22, 433Z, Bucket, Done, Group, Security, Snapshots, Test, User, VPC...
+[2025-12-15T05-47-00Z] Found 9 CloudTrail event(s) related to the drift:
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:46:33Z LookupEvents by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:46:32Z DescribeSecurityGroups by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:46:27Z GetCallerIdentity by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:48Z LookupEvents by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:43Z LookupEvents by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:40Z DescribeSecurityGroups by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:37Z GetBucketLocation by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:37Z ListBuckets by Test from 72.234.224.163
+[2025-12-15T05-47-00Z]   - 2025-12-15T05:44:35Z GetCallerIdentity by Test from 72.234.224.163
+[2025-12-15T05-47-00Z] Removed old legacy snapshot: baseline_2025-12-15T05-44-40Z.json
+[2025-12-15T05-47-00Z] Snapshot count (after trim): 2
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-46-59Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+Found 9 CloudTrail event(s) related to the drift:
+  - 2025-12-15T05:46:33Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:32Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:27Z GetCallerIdentity by Test from 72.234.224.163
+  - 2025-12-15T05:44:48Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:44:43Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:44:40Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:44:37Z GetBucketLocation by Test from 72.234.224.163
+  - 2025-12-15T05:44:37Z ListBuckets by Test from 72.234.224.163
+  - 2025-12-15T05:44:35Z GetCallerIdentity by Test from 72.234.224.163
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-46-59Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+Found 9 CloudTrail event(s) related to the drift:
+  - 2025-12-15T05:46:33Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:32Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:27Z GetCallerIdentity by Test from 72.234.224.163
+  - 2025-12-15T05:44:48Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:44:43Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:44:40Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:44:37Z GetBucketLocation by Test from 72.234.224.163
+  - 2025-12-15T05:44:37Z ListBuckets by Test from 72.234.224.163
+  - 2025-12-15T05:44:35Z GetCallerIdentity by Test from 72.234.224.163
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-46-59Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+Found 18 CloudTrail event(s) related to the drift:
+  - 2025-12-15T05:48:15Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:08Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:00Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:59Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:56Z GetBucketLocation by Test from 72.234.224.163
+  - 2025-12-15T05:46:56Z ListBuckets by Test from 72.234.224.163
+  - 2025-12-15T05:46:54Z GetCallerIdentity by Test from 72.234.224.163
+  - 2025-12-15T05:46:33Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:32Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:29Z ListBuckets by Test from 72.234.224.163
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-49-53Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+Found 18 CloudTrail event(s) related to the drift:
+  - 2025-12-15T05:48:15Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:08Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:00Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:59Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:56Z GetBucketLocation by Test from 72.234.224.163
+  - 2025-12-15T05:46:56Z ListBuckets by Test from 72.234.224.163
+  - 2025-12-15T05:46:54Z GetCallerIdentity by Test from 72.234.224.163
+  - 2025-12-15T05:46:33Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:32Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:46:29Z ListBuckets by Test from 72.234.224.163
+
+[manual compare] Baseline.json vs baseline_2025-12-15T05-53-26Z.json
+
+================================================================================
+WARNING
+================================================================================
+  - Snapshots are from different AWS accounts!
+
+================================================================================
+IAM changes
+================================================================================
+  - User added: Test
+  - User removed: sandbox-user
+
+================================================================================
+S3 changes
+================================================================================
+  - Bucket added: uhsandbox-bucket-01
+  - Bucket removed: sandbox-bucket-asa32
+
+================================================================================
+EC2 Security Group changes
+================================================================================
+  - SG added: default (sg-0bba40ce104f746b6) - default VPC security group
+  - SG removed: launch-wizard-1 (sg-05d8840964f1070c1) - launch-wizard-1 created 2025-09-17T22:01:50.433Z
+  - SG removed: default (sg-0f0da5ce01c608a03) - default VPC security group
+
+Done.
+
+Found 24 CloudTrail event(s) related to the drift:
+  - 2025-12-15T05:49:58Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:49:54Z DescribeSecurityGroups by Test from 72.234.224.163
+  - 2025-12-15T05:49:51Z ListBuckets by Test from 72.234.224.163
+  - 2025-12-15T05:49:51Z GetBucketLocation by Test from 72.234.224.163
+  - 2025-12-15T05:49:49Z GetCallerIdentity by Test from 72.234.224.163
+  - 2025-12-15T05:49:45Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:48:15Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:08Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:47:00Z LookupEvents by Test from 72.234.224.163
+  - 2025-12-15T05:46:59Z DescribeSecurityGroups by Test from 72.234.224.163

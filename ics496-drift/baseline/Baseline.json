@@ -55,15 +55,20 @@
   },
   "iam": {
     "Users": [
-      {
-        "Arn": "arn:aws:iam::987042257148:user/Test",
+ {
+        "Arn": "arn:aws:iam::289956717132:user/sandbox-user",
         "AttachedPolicies": [
-          "arn:aws:iam::aws:policy/SecurityAudit"
+          "arn:aws:iam::aws:policy/SecurityAudit",
+          "arn:aws:iam::aws:policy/IAMUserChangePassword",
+          "arn:aws:iam::aws:policy/AmazonS3ReadOnlyAccess"
         ],
-        "CreateDate": "2025-09-14T19:34:56Z",
+        "CreateDate": "2025-09-17T21:59:04Z",
         "Groups": [],
-        "InlinePolicies": [],
-        "UserName": "Test"
+        "InlinePolicies": [
+          "DemoInlineLeastPriv",
+          "Inline-Change-Policy"
+        ],
+        "UserName": "sandbox-user"
       }
     ]
   },

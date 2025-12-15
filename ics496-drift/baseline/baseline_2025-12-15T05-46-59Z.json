@@ -1,0 +1,96 @@
+{
+  "ec2": {
+    "SecurityGroups": [
+      {
+        "Description": "default VPC security group",
+        "GroupId": "sg-0bba40ce104f746b6",
+        "GroupName": "default",
+        "InboundRules": [
+          {
+            "Desc": null,
+            "FromPort": null,
+            "Protocol": "-1",
+            "SourceGroupId": "sg-0bba40ce104f746b6",
+            "ToPort": null
+          }
+        ],
+        "OutboundRules": [
+          {
+            "CidrIp": "0.0.0.0/0",
+            "Desc": null,
+            "FromPort": null,
+            "Protocol": "-1",
+            "ToPort": null
+          }
+        ],
+        "Tags": {},
+        "VpcId": "vpc-0bc1430b33f3cd0ff"
+      }
+    ]
+  },
+  "iam": {
+    "Users": [
+      {
+        "Arn": "arn:aws:iam::987042257148:user/Test",
+        "AttachedPolicies": [
+          "arn:aws:iam::aws:policy/SecurityAudit"
+        ],
+        "CreateDate": "2025-09-14T19:34:56Z",
+        "Groups": [],
+        "InlinePolicies": [],
+        "UserName": "Test"
+      }
+    ]
+  },
+  "identity": {
+    "account_id": "987042257148",
+    "arn": "arn:aws:iam::987042257148:user/Test",
+    "user_id": "AIDA6LUCNTD6GATW2B7NY"
+  },
+  "meta": {
+    "captured_at_utc": "2025-12-15T05-46-53Z",
+    "service_versions": {
+      "boto3": "1.40.59"
+    }
+  },
+  "s3": {
+    "Buckets": [
+      {
+        "Encryption": {
+          "Rules": [
+            {
+              "ApplyServerSideEncryptionByDefault": {
+                "SSEAlgorithm": "AES256"
+              },
+              "BucketKeyEnabled": true
+            }
+          ]
+        },
+        "Location": null,
+        "Name": "uhsandbox-bucket-01",
+        "Policy": null,
+        "PublicAccessBlock": {
+          "BlockPublicAcls": true,
+          "BlockPublicPolicy": true,
+          "IgnorePublicAcls": true,
+          "RestrictPublicBuckets": true
+        },
+        "Versioning": {
+          "ResponseMetadata": {
+            "HTTPHeaders": {
+              "date": "Mon, 15 Dec 2025 05:46:59 GMT",
+              "server": "AmazonS3",
+              "transfer-encoding": "chunked",
+              "x-amz-id-2": "SJ9Ft53aAVnNRT+FY8+V3Q8Ckft4rRSA6CLRSGihFbYyfK319radmQK34zESvQRpfTxs/z5BytQ=",
+              "x-amz-request-id": "G0J327X3F83W9MHQ"
+            },
+            "HTTPStatusCode": 200,
+            "HostId": "SJ9Ft53aAVnNRT+FY8+V3Q8Ckft4rRSA6CLRSGihFbYyfK319radmQK34zESvQRpfTxs/z5BytQ=",
+            "RequestId": "G0J327X3F83W9MHQ",
+            "RetryAttempts": 0
+          }
+        }
+      }
+    ]
+  }
+}

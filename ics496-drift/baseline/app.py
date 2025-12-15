@@ -319,6 +319,17 @@ def get_latest_comparison():
         current_items = []
         section_keywords = ['IAM', 'S3', 'EC2', 'WARNING', 'changes']
         warning_text = None
+
+        def _normalize_section(name: str) -> str:
+          n = name.strip()
+          up = n.upper()
+          if 'IAM' in up:
+            return 'IAM users'
+          if 'S3' in up:
+            return 'S3 changes'
+          if 'EC2' in up or 'SECURITY' in up or 'SECURITY GROUP' in up:
+            return 'EC2 Security Group changes'
+          return n
         
         for line in lines:
             stripped = line.strip()
@@ -337,12 +348,13 @@ def get_latest_comparison():
             if stripped and not stripped.startswith('-'):
                 is_section = any(kw in stripped for kw in section_keywords)
                 if is_section and stripped not in ('Done.', 'Baseline.json'):
-                    if current_section and current_items:
-                        changes.append({"type": current_section, "items": current_items})
-                    # Skip WARNING section in changes
-                    if 'WARNING' not in stripped:
-                        current_section = stripped
-                        current_items = []
+                  if current_section and current_items:
+                    changes.append({"type": current_section, "items": current_items})
+                  # Skip WARNING section in changes
+                  if 'WARNING' not in stripped:
+                    # Normalize section names so downstream display matches expected keys
+                    current_section = _normalize_section(stripped)
+                    current_items = []
                     continue
             
             # Parse change items (lines starting with "- ")
